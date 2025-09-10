@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Home Decor - Home</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" type="image/png" sizes="32x32" href="logo.png" />
+
+  <style>
+    /* Additional card grid styles for home page */
+
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.5rem;
+      margin-top: 1.5rem;
+    }
+
+    .card {
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      cursor: pointer;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .card:hover,
+    .card:focus {
+      transform: translateY(-6px);
+      box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+      outline: none;
+    }
+
+    .card img {
+      width: 110%;
+      height: 285px;
+      object-fit: cover;
+      border-bottom: 1px solid #ddd;
+    }
+
+    .card-content {
+      padding: 1rem;
+      flex-grow: 1;
+    }
+
+    .card-content h3 {
+      margin: 0 0 0.5rem 0;
+      text-transform: capitalize;
+    }
+
+    .card-content p {
+      margin: 0;
+      color: #555;
+      font-size: 0.95rem;
+      line-height: 1.3;
+    }
+  </style>
+</head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DX6LH5J5CS"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-DX6LH5J5CS');
+</script>
+<body>
+
+
+  <header>
+    <h1>Home Decor</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact Us</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Furniture Blogs</h2>
+    <div class="cards-grid">
+      <a href="blog-chair.html" class="card" tabindex="0">
+        <img src="https://foter.com/photos/420/rounded-back-modern-wood-dining-chair.jpeg" alt="Chair" />
+        <div class="card-content">
+          <h3>Chair</h3>
+          <p>Discover stylish and comfortable chairs for every room.</p>
+        </div>
+      </a>
+
+      <a href="blog-sofa.html" class="card" tabindex="0">
+        <img src="https://cdn1.vente-unique.com/thumbnails/product/140/140123/product_raw/xs/_7199973.jpg" alt="Sofa" />
+        <div class="card-content">
+          <h3>Sofa</h3>
+          <p>Explore sofas that blend comfort with timeless design.</p>
+        </div>
+      </a>
+
+      <a href="blog-bed.html" class="card" tabindex="0">
+        <img src="http://www.headingwest.org/wp-content/uploads/2013/11/bed.jpg" alt="Bed" />
+        <div class="card-content">
+          <h3>Bed</h3>
+          <p>Find beds that ensure a restful and cozy night’s sleep.</p>
+        </div>
+      </a>
+
+      <a href="blog-table.html" class="card" tabindex="0">
+        <img src="https://cdn3.bigcommerce.com/s-psnihlu/images/stencil/original/uploaded_images/your-table.jpg?t=1502298724" alt="Table" />
+        <div class="card-content">
+          <h3>Table</h3>
+          <p>Stylish tables for dining, working, and more.</p>
+        </div>
+      </a>
+
+      <a href="blog-lamp.html" class="card" tabindex="0">
+        <img src="https://i5.walmartimages.com/asr/32fd6564-a065-4902-b2ec-361aa8370f72_1.9fdef678d7f777809b7aff6547d40a86.jpeg" alt="Lamp" />
+        <div class="card-content">
+          <h3>Lamp</h3>
+          <p>Elegant lighting solutions for every corner of your home.</p>
+        </div>
+      </a>
+
+      <a href="blog-cupboard.html" class="card" tabindex="0">
+        <img src="https://www.121officefurniture.co.uk/Uploads/2021/05/11/x600/ljtb0spe_wds1245cpok-front-45-open.jpg" alt="Cupboard" />
+        <div class="card-content">
+          <h3>Cupboard</h3>
+          <p>Elegant and functional cupboards to organize and enhance every room in your home.</p>
+        </div>
+      </a>
+    </div>
+  </main>
+  <main>
+    <h2>Home Decor Blogs</h2>
+    <div class="cards-grid">
+      <a href="blog-trending1.html" class="card" tabindex="0">
+        <img src="https://i.ytimg.com/vi/EUJH3iD8oCE/maxresdefault.jpg" alt="Candles and Candle Holders" />
+        <div class="card-content">
+          <h3>Trending Home Decor Styles for 2025: Creating Spaces with Soul and Style</h3>
+          <p>As we move through 2025, home decor is evolving into a heartfelt blend of authenticity, comfort, and visual richness. Interior designers spotlight several key trends shaping stylish, personal, and inviting homes this year.</p>
+        </div>
+      </a>
+
+      <a href="blog-trending2.html" class="card" tabindex="0">
+        <img src="https://i.ytimg.com/vi/KQtT_b_0m5c/maxresdefault.jpg" alt="Mirrors" />
+        <div class="card-content">
+          <h3>Fresh Home Decor Trends for 2025: Embrace Comfort and Creativity</h3>
+          <p>As we progress through 2025, home decor is increasingly focused on blending comfort with artistic individuality. The strongest trends emphasize spaces that feel welcoming yet thoughtfully curated with creative flair.</p>
+        </div>
+      </a>
+
+      <a href="blog-trending3.html" class="card" tabindex="0">
+        <img src="https://tse4.mm.bing.net/th/id/OIP.GoCbviKDgWRHsq9nflcoBQHaE8?pid=Api&P=0&h=220" alt="paintings" />
+        <div class="card-content">
+          <h3>2025 Home Decor Inspirations: Style, Comfort, and Sustainability</h3>
+          <p>The year 2025 invites homeowners to blend style, comfort, and sustainability in their living spaces. Interior trends focus on natural materials, cozy textures, and eco-conscious choices that foster a welcoming and thoughtful home environment.
+
+</p>
+        </div>
+      </a>
+ </div>
+  </main>
+  <footer>
+    <nav class="footer-nav">
+      <a href="terms.html">Terms & Conditions</a> |
+      <a href="disclaimer.html">Disclaimer</a> |
+      <a href="privacy.html">Privacy Policy</a>
+    </nav>
+    <p>© 2025 Home Decor. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
